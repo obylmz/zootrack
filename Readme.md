@@ -31,10 +31,11 @@ ZooTrack, Hayvanat Bahçesi yöneticilerinin ve bakıcılarının, hayvanların 
 ## Ekran Görüntüleri
 
 ### 1. Giriş Sayfası (Login)
-*[Buraya Giriş Sayfası Ekran Görüntüsünü Ekleyiniz]*
+<img width="596" height="600" alt="image" src="https://github.com/user-attachments/assets/9194de0a-3c55-495b-9a6e-28e04f2f6ca7" />
 
 ### 2. Yönetim Paneli (Dashboard / Liste)
-*[Buraya Liste & İstatistik Paneli Ekran Görüntüsünü Ekleyiniz]*
+<img width="1919" height="227" alt="image" src="https://github.com/user-attachments/assets/fed5369e-deca-4739-94bf-1676ba8ccdcb" />
+
 
 ---
 
@@ -42,5 +43,6 @@ ZooTrack, Hayvanat Bahçesi yöneticilerinin ve bakıcılarının, hayvanların 
 
 Projenin özelliklerini, kod yapısını ve çalışmasını anlatan tanıtım videosuna aşağıdaki bağlantıdan ulaşabilirsiniz:
 
-👉 **[Proje Tanıtım Videosu Bağlantısı (Youtube / Google Drive)]()**
-"# zootrack" 
+https://youtu.be/x-FLN_oyF8w
+
+Projemizin Web Site Linki: http://95.130.171.20/~st23360859067/login.php
