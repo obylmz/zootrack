@@ -1,0 +1,9 @@
+# Windows temporary files
+~$*
+*.tmp
+
+# IDEs and OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
